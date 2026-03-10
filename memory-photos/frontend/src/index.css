@@ -1,0 +1,17 @@
+@import "tailwindcss";
+
+:root {
+  --color-sage: #9caa8a;
+  --color-cream: #f5f0e8;
+  --color-sand: #e8dfd4;
+  --color-rose: #d4a5a5;
+  --color-slate: #5c6b73;
+  --color-ink: #2c3e50;
+}
+
+body {
+  font-family: 'DM Sans', system-ui, sans-serif;
+  background: var(--color-cream);
+  color: var(--color-ink);
+  min-height: 100vh;
+}
